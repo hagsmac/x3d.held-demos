@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Held X3D Demos</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1d1c1a;--mute:#5e5a52;--card:#fff;--line:#dedad0;--acc:#1f6f8b;--warn:#8a5a12}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--fg:#ecebe6;--mute:#a19d94;--card:#1b1d20;--line:#2c2f33;--acc:#6cc0dc;--warn:#e0b46a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 16px}h1{font-size:2rem;margin:0 0 .3em}p.lede{color:var(--mute);margin:0 0 2em}
+ul{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+a.card{display:block;height:100%;box-sizing:border-box;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--acc)}a.card b{display:block;color:var(--acc);margin-bottom:6px}a.card span{display:block;color:var(--warn);font-size:.88rem}
+</style></head><body><main>
+<h1>Held X3D Demos</h1>
+<p class="lede">Six X3D pages built on real data whose licensing is not yet settled. Each card states what is open about its data; see the README for details.</p>
+<ul>
+<li><a class="card" href="atmosphere-ocean-atlas/"><b>Atmosphere–Ocean Atlas</b><span>NOAA ERSST v5 is public domain; the ERA-Interim winds and ROMS TXLA hindcast carry no licence on the page.</span></a></li>
+<li><a class="card" href="collider-atlas/"><b>Collider Atlas</b><span>Dimuon data is CMS Open Data via scikit-hep-testdata (BSD-3); the second sample may be simulated.</span></a></li>
+<li><a class="card" href="connectome-atlas/"><b>Connectome Atlas</b><span>Cortex licence graded "suspected"; HCP data use terms apply to the matrix.</span></a></li>
+<li><a class="card" href="radiotherapy-atlas/"><b>Radiotherapy Atlas</b><span>Anonymised RT plan from dicompyler-core test data; no licence stated.</span></a></li>
+<li><a class="card" href="kaggle-lane/"><b>Kaggle Lane</b><span>Built from a 724-row kaggle-solutions listing whose licence is unchecked.</span></a></li>
+<li><a class="card" href="bridge-atlas-260/"><b>Bridge Atlas 260</b><span>An audit report rather than a data demo; its final home is undecided.</span></a></li>
+</ul>
+</main></body></html>

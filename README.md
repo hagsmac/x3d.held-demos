@@ -1,6 +1,6 @@
-# Held demos (local only)
+# Held demos
 
-Copies of the pages from the 29 Nov attachments, kept out of x3d.demo until their data questions are settled. This folder is its own git repository so enhancements are tracked; it has no remote and is never pushed.
+Copies of the pages from the 29 Nov attachments, kept out of x3d.demo until their data questions are settled. Published on GitHub Pages at https://hagsmac.github.io/x3d.held-demos/ (December 2026), with the data caveats below shown on the landing page. The local URLs and preview configs are for working on them.
 
 | Demo | Local URL | Preview config |
 |---|---|---|
